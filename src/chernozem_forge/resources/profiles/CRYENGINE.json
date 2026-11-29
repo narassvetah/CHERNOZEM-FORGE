@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "name": "CRYENGINE",
+  "engine_target": "CRYENGINE",
+  "description": "Built-in starting conventions for CRYENGINE projects. Verify naming rules against the target project; these are not official engine requirements. Target engine versions: CRYENGINE 5.0.0–5.7 LTS, including 5.7.1. These are CHERNOZEM FORGE naming and texture-workflow targets, not a guarantee of SDK or asset-format compatibility.",
+  "categories": [
+    {
+      "name": "Materials",
+      "prefix": "M_"
+    },
+    {
+      "name": "Static Mesh Entity",
+      "prefix": "SME_"
+    },
+    {
+      "name": "Characters",
+      "prefix": "CH_"
+    },
+    {
+      "name": "Skeletal Mesh",
+      "prefix": "SK_"
+    },
+    {
+      "name": "Vehicles",
+      "prefix": "VEH_"
+    },
+    {
+      "name": "Environment Props",
+      "prefix": "PROP_"
+    },
+    {
+      "name": "Textures",
+      "prefix": "TX_"
+    },
+    {
+      "name": "Animations",
+      "prefix": "AN_"
+    },
+    {
+      "name": "Sound Effects",
+      "prefix": "SFX_"
+    },
+    {
+      "name": "Ambient Sounds",
+      "prefix": "AMB_"
+    },
+    {
+      "name": "Music",
+      "prefix": "MUS_"
+    },
+    {
+      "name": "Voice",
+      "prefix": "VO_"
+    },
+    {
+      "name": "User Interface",
+      "prefix": "UI_"
+    },
+    {
+      "name": "Visual Effects",
+      "prefix": "FX_"
+    },
+    {
+      "name": "Documents",
+      "prefix": "D_"
+    }
+  ],
+  "texture_maps": [
+    {
+      "name": "Diffuse / Albedo",
+      "suffix": "_diff",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Normal Map",
+      "suffix": "_ddn",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Normal Map with Alpha",
+      "suffix": "_ddna",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Specular",
+      "suffix": "_spec",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Displacement",
+      "suffix": "_displ",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Detail Map",
+      "suffix": "_detail",
+      "enabled": true,
+      "prefix": ""
+    }
+  ],
+  "texture_workflows": {
+    "normal_convention": "DirectX",
+    "pbr_workflow": "Specular-Glossiness",
+    "packed_layout": "Custom"
+  }
+}

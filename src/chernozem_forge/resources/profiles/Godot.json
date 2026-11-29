@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "name": "Godot",
+  "engine_target": "Godot Engine",
+  "description": "Built-in Godot-oriented starting conventions. These are project conventions, not engine-enforced rules. Target engine versions: Godot 3.x and Godot 4.x (reference release: Godot 4.7.x). These are CHERNOZEM FORGE naming and texture-workflow targets, not a guarantee of SDK or asset-format compatibility.",
+  "categories": [
+    {
+      "name": "Textures",
+      "prefix": "TX_"
+    },
+    {
+      "name": "Materials",
+      "prefix": "MAT_"
+    },
+    {
+      "name": "Scenes",
+      "prefix": "SCN_"
+    },
+    {
+      "name": "Scripts",
+      "prefix": "SCR_"
+    },
+    {
+      "name": "Shaders",
+      "prefix": "SHD_"
+    },
+    {
+      "name": "Animations",
+      "prefix": "ANIM_"
+    },
+    {
+      "name": "Audio",
+      "prefix": "AUD_"
+    },
+    {
+      "name": "Fonts",
+      "prefix": "FNT_"
+    },
+    {
+      "name": "User Interface",
+      "prefix": "UI_"
+    },
+    {
+      "name": "Visual Effects",
+      "prefix": "VFX_"
+    },
+    {
+      "name": "3D Models",
+      "prefix": "MDL_"
+    }
+  ],
+  "texture_maps": [
+    {
+      "name": "Albedo",
+      "suffix": "_albedo",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Normal",
+      "suffix": "_normal",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Roughness",
+      "suffix": "_roughness",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Metallic",
+      "suffix": "_metallic",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Ambient Occlusion",
+      "suffix": "_ao",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Emission",
+      "suffix": "_emission",
+      "enabled": true,
+      "prefix": ""
+    }
+  ],
+  "texture_workflows": {
+    "normal_convention": "OpenGL",
+    "pbr_workflow": "Metallic-Roughness",
+    "packed_layout": "Separate"
+  }
+}

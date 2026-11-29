@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chernozem-forge"
+version = "1.4.19"
+description = "Asset Naming Toolkit for CRYENGINE and custom game projects"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary - free to use by the project owner" }
+authors = [{ name = "CHERNOZEM FORGE" }]
+dependencies = ["PySide6>=6.8,<7.0", "Pillow>=10.0,<13", "numpy>=1.26,<3"]
+
+[project.scripts]
+chernozem-forge = "chernozem_forge.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+chernozem_forge = ["resources/profiles/*.json", "resources/i18n/*.json", "resources/branding/*", "resources/docs/*.md", "resources/app_icon.ico"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

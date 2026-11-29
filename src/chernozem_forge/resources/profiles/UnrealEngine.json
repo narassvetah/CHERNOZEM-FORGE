@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "name": "UnrealEngine",
+  "engine_target": "Unreal Engine",
+  "description": "Built-in Unreal Engine-oriented starting conventions. Adapt only through a separate user profile; conventions vary by studio and project. Target engine versions: Unreal Engine 4.27 and 5.0–5.8. These are CHERNOZEM FORGE naming and texture-workflow targets, not a guarantee of SDK or asset-format compatibility.",
+  "categories": [
+    {
+      "name": "Textures",
+      "prefix": "TX_"
+    },
+    {
+      "name": "Materials",
+      "prefix": "M_"
+    },
+    {
+      "name": "Material Instances",
+      "prefix": "MI_"
+    },
+    {
+      "name": "Static Mesh",
+      "prefix": "SM_"
+    },
+    {
+      "name": "Skeletal Mesh",
+      "prefix": "SK_"
+    },
+    {
+      "name": "Blueprints",
+      "prefix": "BP_"
+    },
+    {
+      "name": "Widget Blueprints",
+      "prefix": "WBP_"
+    },
+    {
+      "name": "Animations",
+      "prefix": "A_"
+    },
+    {
+      "name": "Animation Sequences",
+      "prefix": "AS_"
+    },
+    {
+      "name": "Sound Effects",
+      "prefix": "SFX_"
+    },
+    {
+      "name": "Visual Effects",
+      "prefix": "VFX_"
+    },
+    {
+      "name": "Levels",
+      "prefix": "L_"
+    },
+    {
+      "name": "Physics Assets",
+      "prefix": "PHYS_"
+    }
+  ],
+  "texture_maps": [
+    {
+      "name": "Base Color",
+      "suffix": "_BC",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Normal",
+      "suffix": "_N",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Ambient Occlusion",
+      "suffix": "_AO",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Roughness",
+      "suffix": "_R",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Metallic",
+      "suffix": "_M",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Occlusion / Roughness / Metallic",
+      "suffix": "_ORM",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Emissive",
+      "suffix": "_E",
+      "enabled": true,
+      "prefix": ""
+    }
+  ],
+  "texture_workflows": {
+    "normal_convention": "DirectX",
+    "pbr_workflow": "Metallic-Roughness",
+    "packed_layout": "ORM"
+  }
+}

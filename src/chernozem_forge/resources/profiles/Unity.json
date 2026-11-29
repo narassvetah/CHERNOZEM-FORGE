@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "name": "Unity",
+  "engine_target": "Unity",
+  "description": "Built-in Unity-oriented starting conventions. These are project conventions, not engine-enforced rules. Target engine versions: Unity 2021.3 LTS, 2022.3 LTS, and Unity 6.x (reference release: Unity 6.3 LTS). These are CHERNOZEM FORGE naming and texture-workflow targets, not a guarantee of SDK or asset-format compatibility.",
+  "categories": [
+    {
+      "name": "Textures",
+      "prefix": "TX_"
+    },
+    {
+      "name": "Materials",
+      "prefix": "MAT_"
+    },
+    {
+      "name": "Models",
+      "prefix": "MOD_"
+    },
+    {
+      "name": "Prefabs",
+      "prefix": "PF_"
+    },
+    {
+      "name": "Scenes",
+      "prefix": "SCN_"
+    },
+    {
+      "name": "Scripts",
+      "prefix": "SCR_"
+    },
+    {
+      "name": "Animations",
+      "prefix": "ANIM_"
+    },
+    {
+      "name": "Audio",
+      "prefix": "AUD_"
+    },
+    {
+      "name": "User Interface",
+      "prefix": "UI_"
+    },
+    {
+      "name": "Visual Effects",
+      "prefix": "VFX_"
+    },
+    {
+      "name": "Shaders",
+      "prefix": "SHD_"
+    },
+    {
+      "name": "Fonts",
+      "prefix": "FNT_"
+    }
+  ],
+  "texture_maps": [
+    {
+      "name": "Albedo",
+      "suffix": "_Albedo",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Normal",
+      "suffix": "_Normal",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Metallic",
+      "suffix": "_Metallic",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Roughness",
+      "suffix": "_Roughness",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Ambient Occlusion",
+      "suffix": "_AO",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Emission",
+      "suffix": "_Emission",
+      "enabled": true,
+      "prefix": ""
+    }
+  ],
+  "texture_workflows": {
+    "normal_convention": "DirectX",
+    "pbr_workflow": "Metallic-Roughness",
+    "packed_layout": "Metallic-Smoothness"
+  }
+}

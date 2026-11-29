@@ -1,0 +1,24 @@
+CHERNOZEM FORGE — LAUNCH WITHOUT COMMAND PROMPT
+
+Windows 10 / 11
+
+1. Install Python 3.11 or newer from https://www.python.org/downloads/windows/.
+   Keep the Python Launcher (py) enabled in the installer.
+2. Extract the complete source archive into a normal writable folder.
+3. Double-click: START CHERNOZEM FORGE.vbs
+4. On the first launch, the launcher silently creates .venv and installs
+   PySide6, Pillow and NumPy. An internet connection is required for this step.
+5. CHERNOZEM FORGE then opens without a Command Prompt window. Later launches
+   reuse the environment and do not reinstall packages.
+
+If startup fails, a message box shows the launcher log location:
+%LOCALAPPDATA%\CHERNOZEM FORGE\logs\launcher.log
+
+The regular run_windows.bat remains available for visible troubleshooting.
+
+PRODUCTION EXE
+
+To build a Windows application folder, run build_windows.bat. The PyInstaller
+spec uses console=False, so the resulting CHERNOZEM FORGE.exe also opens without
+Command Prompt. Copy the entire "dist\CHERNOZEM FORGE" folder to another PC,
+not only the EXE.

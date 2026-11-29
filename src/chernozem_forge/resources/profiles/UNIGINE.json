@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "name": "UNIGINE",
+  "engine_target": "UNIGINE 2",
+  "description": "UNIGINE 2 starter conventions using the documented texture-import postfixes. UNIGINE Editor imports source images and generates native runtime texture assets (.texture in modern versions); DDS may also be imported unchanged. These category prefixes are CHERNOZEM FORGE naming suggestions, not engine requirements. For mesh_base Shading maps: R=Metalness, G=Roughness, B=Specular (optional), A=Microfiber (optional). Normal maps use DirectX Y-. Target engine versions: UNIGINE 2.x (reference SDK: 2.22). These are CHERNOZEM FORGE naming and texture-workflow targets, not a guarantee of SDK or asset-format compatibility.",
+  "categories": [
+    {
+      "name": "Textures",
+      "prefix": "TX_"
+    },
+    {
+      "name": "Static Mesh",
+      "prefix": "mesh_"
+    },
+    {
+      "name": "Skinned Mesh",
+      "prefix": "skin_"
+    },
+    {
+      "name": "Material",
+      "prefix": "mat_"
+    },
+    {
+      "name": "Animation",
+      "prefix": "anim_"
+    },
+    {
+      "name": "Skeleton",
+      "prefix": "skel_"
+    },
+    {
+      "name": "World / Scene",
+      "prefix": "world_"
+    },
+    {
+      "name": "Visual Effects",
+      "prefix": "vfx_"
+    },
+    {
+      "name": "Sound Effects",
+      "prefix": "sfx_"
+    },
+    {
+      "name": "Nodes",
+      "prefix": "NODE_"
+    },
+    {
+      "name": "Properties",
+      "prefix": "PROP_"
+    },
+    {
+      "name": "User Interface",
+      "prefix": "UI_"
+    },
+    {
+      "name": "Shaders",
+      "prefix": "SHD_"
+    },
+    {
+      "name": "Scripts",
+      "prefix": "SCR_"
+    },
+    {
+      "name": "Documents",
+      "prefix": "DOC_"
+    }
+  ],
+  "texture_maps": [
+    {
+      "name": "Albedo",
+      "suffix": "_alb",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Diffuse",
+      "suffix": "_d",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Shading (Metalness / Roughness / Specular / Microfiber)",
+      "suffix": "_sh",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Specular / Glossiness",
+      "suffix": "_s",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Normal Map",
+      "suffix": "_n",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Normal Map with Opacity",
+      "suffix": "_nrgb",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Ambient Occlusion",
+      "suffix": "_a",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Parallax / Height",
+      "suffix": "_h",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Light Map",
+      "suffix": "_l",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Emission",
+      "suffix": "_e",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Mask",
+      "suffix": "_m",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Cubemap",
+      "suffix": "_c",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Voxel Probe",
+      "suffix": "_vp",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "Volume Texture",
+      "suffix": "_v",
+      "enabled": true,
+      "prefix": ""
+    },
+    {
+      "name": "IES Profile",
+      "suffix": "_ies",
+      "enabled": true,
+      "prefix": ""
+    }
+  ],
+  "texture_workflows": {
+    "normal_convention": "DirectX",
+    "pbr_workflow": "Metallic-Roughness",
+    "packed_layout": "Custom"
+  }
+}
